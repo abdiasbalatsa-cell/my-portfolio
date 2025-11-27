@@ -1,0 +1,526 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+li
+{
+    list-style: none;
+}
+nav ul li a
+{
+    color: #777;
+    height: inherit;
+    padding:20px 5px;
+    border-radius: 0 0 5px 5px;
+    transition: all 0.3s ease-in 0s;
+}
+nav ul li a:focus
+{
+    border-bottom: 2px solid  blueviolet;
+}
+nav ul li a:hover
+{
+    background-color: rgb(183, 163, 202);
+    color: white;
+}
+body
+{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+    width: 100%;
+    margin: auto;
+    color: #777;
+}
+p
+{
+    font-size: 0.8em;
+}
+header
+{
+    width: 100%;
+    height: 60px;
+    background-color: rgba(255, 255, 255,0.95);
+    position: fixed;
+    top: 0;
+    z-index: 1;
+}
+.title
+{  
+    width: 1100px;
+    margin: auto;
+    height: 60px;
+   /* margin: auto;*/
+    position: relative;
+    /*position: fixed;
+    top: 0;
+    z-index: 1;*/
+}
+nav ul li 
+{
+    list-style: none;
+    display: inline-block;
+    margin: 7px 0 0 7px ;
+    font-weight: bold;
+}
+nav, #logo
+{
+    display: inline-block;
+    margin: 0px;
+}
+nav
+{
+    position: absolute;
+    right: 30px;
+    /*margin-left: 500px;*/
+    padding: 10px 0;
+}
+h1
+{
+    font-size: 1.5em;
+    color: blueviolet;
+    padding: 10px 0;
+}
+.dot
+{
+    color: #777;
+}
+.main_image
+{
+
+    width: 1100px;
+    position: relative;
+    margin: 150px auto;
+}
+.banner
+{
+    width: 50%;
+    margin-right: 30px;
+}
+.text
+{
+    font-size: 3.5em;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+.text.anim
+{
+    animation-delay: 1s;
+}
+strong
+{
+    color: blueviolet;
+}
+.btn
+{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.5em;
+    display: block;
+    border: 5px solid blueviolet;
+    padding: 10px 10px 10px 20px;
+    width: 150px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    background-color: rgb(183, 163, 202);
+    border-radius: 40px 0 40px 40px;
+    color: blueviolet;
+
+    transition: all 0.3s ease-in 0s;
+}
+.btn.anim
+{
+    animation-delay: 2s;
+}
+.btn:hover
+{
+    border-radius: 40px;
+    background-color: blueviolet;
+    color: white;
+}
+.container
+{
+    width: 400px;
+    height:400px;
+    padding: 3px;
+    border-radius: 100%;
+    position: absolute;
+    right: 20px;
+    top: 0;
+    /*z-index: -1;*/
+    margin-right: 50px;
+    border: 5px solid blueviolet;
+}
+.container.anim
+{
+    animation-delay: 4s;
+}
+img
+{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit:fill;
+    border-radius: inherit;
+}
+.fa-brands
+{
+    margin: 10px;
+    cursor: pointer;
+}
+.fa-brands.anim
+{
+    animation-delay: 3s;
+}
+.fa-facebook
+{
+    color: rgb(47, 47, 240);
+}
+.fa-instagram
+{
+    color: rgb(232, 18, 18);
+}
+.fa-twitter
+{
+    color: rgb(90, 84, 222);
+}
+.fa-whatsapp
+{
+    color: rgb(0, 165, 17);
+}
+#about
+{
+    width: 1100px;
+    position: relative;
+    padding: 0 20px 0 20px;
+    margin: auto;
+    margin-bottom: 100px;
+}
+#about .heading
+{
+    color: blueviolet;
+    position: relative;
+    left: -7px;
+}
+#skills .heading
+{
+    color: blueviolet;
+    position: relative;
+    left: -2px;
+}
+#portfolio .heading
+{
+    color: blueviolet;
+    position: relative;
+    left: -22px;
+}
+#contact .heading
+{
+    color: blueviolet;
+    position: relative;
+    left: -17px;
+}
+h2
+{
+    border-bottom: 3px solid blueviolet;
+    padding: 2px;
+    text-align: center;
+    width: 55px;
+    margin: 20px auto;
+}
+.p1
+{
+    font-size: 1.2em;
+    width: 500px;
+    margin-left: 100px;
+    text-align: justify;
+}
+h3
+{
+    margin-bottom: 20px;
+}
+#about ul li
+{
+    list-style: none;
+    display: inline-block;
+    margin-top: 40px;
+    vertical-align: middle;
+}
+.photo_about
+{
+    border-radius: 7px;
+    width: 250px;
+    height: 350px;
+    margin-left: 200px;
+    box-shadow: 1px 1px 8px #777;
+}
+.young
+{
+    width: 500px;
+    height: 300px;
+    border-radius: 7px;
+    margin-left: 20px;
+    box-shadow: 1px 1px 8px #777;
+}
+#skills
+{
+    width: 1100px;
+    margin-bottom: 60px;
+    margin: auto;
+    padding: 10px;
+}
+.pro_skills, .tech
+{
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: 40px;
+}
+.pro_skills
+{
+    width: 550px;
+    font-size: 1.1em;
+    text-align: justify;
+}
+.pro_skills ul li
+{
+    width: 550px;
+    /*border-bottom: 3px solid blueviolet;*/
+    /*padding: 10px;*/
+    margin: 20px 0;
+    border-radius: 3px;
+    box-shadow: 1px 1px 5px #777;
+    font-weight: bold;
+    position: relative;
+}
+em
+{
+    font-style: normal;
+    position: absolute;
+    right: 10px;
+    top: 20px;
+}
+i
+{
+   padding: 0 5px;
+}
+.html
+{
+    padding: 7px 7px 5px 60px;
+    width: 470px;
+    position: absolute;
+    left: 0;
+    top: 15px;
+    border-bottom: 5px solid blueviolet;
+}
+.css
+{
+    padding: 7px 7px 5px 60px;
+    width: 440px;
+    position: absolute;
+    left: 0;
+    top: 15px;
+    border-bottom: 5px solid blueviolet;
+}
+.java
+{
+    padding: 7px 7px 5px 60px;
+    width: 400px;
+    position: absolute;
+    left: 0;
+    top: 15px;
+    border-bottom: 5px solid blueviolet;
+}
+.ux
+{
+    padding: 7px 7px 5px 60px;
+    width: 400px;
+    position: absolute;
+    left: 0;
+    top: 15px;
+    border-bottom: 5px solid blueviolet;
+}
+.fa-solid
+{
+    margin: 10px 10px;
+}
+#portfolio
+{
+    padding: 10px;
+    width: 1100px;
+    margin: auto;
+}
+.box
+{
+    margin: 60px 0;
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
+     
+    gap: 30px 30px;
+}
+.image
+{
+    box-shadow: 1px 1px 8px #777;
+    border-radius: 15px;
+    /*width: 300px;*/
+    height: 200px;
+}
+#contact
+{
+    padding: 10px;
+}
+form
+{
+    margin: 50px auto;
+    width: 300px;
+}
+input
+{
+    border: 2px solid #777;
+    width: 275px;
+    margin: 10px;
+    padding: 15px 5px;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+textarea
+{
+    border: 2px solid #777;
+    width: 275px;
+    margin: 10px;
+    padding: 15px 5px;
+    border-radius: 5px;
+    font-size: 1.1em;
+}
+input[value]
+{
+    width: 150px;
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    transition: all 0.2s ease-in 0s;
+}
+input[value]:hover
+{
+    background-color:  rgb(183, 163, 202);
+    border: 5px solid blueviolet;
+    color: blueviolet;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+footer
+{
+    width: 100%;
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+footer #logo
+{
+    color: white;
+    display: block;
+    margin: 10px;
+}
+footer #logo .dot
+{
+    color: blueviolet;
+}
+footer .fa-brands
+{
+    margin: 20px 20px 30px 20px;
+}
+@keyframes anim
+{
+    /*0%{opacity: 0; transform: translateY(-50px);}
+    25%{opacity: 0.25; transform: translateY(-35px);}
+    50%{opacity: 0.5; transform: translateY(-25px);}
+    75%{opacity: 0.75; transform: translateY(-10px);}*/
+    100%{opacity: 1; transform: translateY(0px);}
+}
+.anim
+{
+    transform: translateY(-50px);
+    opacity: 0;
+    animation: anim 1s linear forwards;
+}
+/* Nouvelles regles CSS pour les mobiles */
+
+@media (max-device-width: 480px)
+{
+    .title, #about, #skills, #portfolio, #contact, .main_image{
+        width: auto;
+    }
+    header, #about{
+        position: static;
+    }
+    .title{
+        position: none;
+    }
+    .title #logo{
+        display: block;
+        width: 100px;
+        margin: auto;
+    }
+    nav{
+        display: block;
+        position: static;
+        bottom: 0px;
+
+    }nav ul li{
+        margin-left: 5px;
+    }
+    .banner{
+        width: auto;
+        padding: 15px;
+        position: relative;
+        bottom: -110px;
+    }
+    .container{
+    width: 200px;
+    height:200px;
+    padding: 2px;
+    border-radius: 100%;
+    display: block;
+    margin: auto;
+    position: absolute;
+    top: -70px;
+    left: 20px;
+    border: 3px solid blueviolet;
+    }
+    .p1{
+       width: auto;
+       margin: auto;
+    }
+    .photo_about{
+        width: 200px;
+        height: 250px;
+        margin-left: 90px;
+    }
+    .tech{
+        display: none;
+    }
+    .pro_skills{
+        width: auto;
+    }
+    .pro_skills ul li{
+        width: auto;
+    }
+    .html{
+    width: 280px;
+    }
+    .css{
+        width: 250px;
+    }
+    .java{
+        width: 150px;
+    }
+    .ux{
+        width: 220px;
+    }
+    .form{
+        width: auto;
+    }
+}
